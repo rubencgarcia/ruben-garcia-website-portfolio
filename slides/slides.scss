@@ -1,0 +1,17 @@
+/*-- scss:defaults --*/
+$body-bg: #f4f7f8;
+$body-color: #12303a;
+$link-color: #0f766e;
+$presentation-heading-color: #0b4f6c;
+$presentation-heading-font-weight: 700;
+$presentation-font-size-root: 34px;
+$font-family-sans-serif: "Helvetica Neue", Arial, sans-serif;
+
+/*-- scss:rules --*/
+.reveal .title-slide { background: linear-gradient(135deg, #0b4f6c, #0f766e); }
+.reveal .title-slide h1, .reveal .title-slide h3, .reveal .title-slide p { color: #fff; }
+.reveal h2 { border-bottom: 4px solid #c9a227; padding-bottom: 0.2em; }
+.reveal .gold { color: #c9a227; font-weight: 700; }
+.reveal .silver-box { background: #dfe5e9; border-left: 8px solid #0f766e; padding: 0.4em 0.8em; border-radius: 6px; }
+.reveal table th { background: #0b4f6c; color: #fff; }
+.reveal table tr:nth-child(even) { background: #e8eef1; }

@@ -1,0 +1,8 @@
+---
+title: "Collins College Enrollment and Retention: Slides"
+description: "Revealjs presentation on the Collins College enrollment and retention analytics project."
+---
+
+<iframe src="slides/collins-retention.html" width="100%" height="520" style="border:1px solid #ccc;" title="Collins College project slides"></iframe>
+
+[Open the slides in a full window](slides/collins-retention.html){target="_blank"}

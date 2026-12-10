@@ -1,0 +1,14 @@
+---
+title: "Certifications"
+description: "HubSpot, Google Analytics, and LinkedIn Learning certifications earned by Ruben Garcia in 2026."
+---
+
+::: {layout-ncol=2}
+![HubSpot Digital Advertising Certified (valid Dec 2, 2026 to Dec 31, 2028)](images/certs/hubspot-digital-advertising.png){fig-alt="HubSpot Digital Advertising Certified certificate for Ruben Garcia"}
+
+![HubSpot Email Marketing Certified (valid Dec 6, 2026 to Jan 4, 2029)](images/certs/hubspot-email-marketing.png){fig-alt="HubSpot Email Marketing Certified certificate for Ruben Garcia"}
+
+![Google Analytics Certification (issued Sep 14, 2026)](images/certs/google-analytics.jpg){fig-alt="Google Analytics Certification for Ruben Garcia"}
+
+![LinkedIn Learning: Excel PivotTables (completed Oct 15, 2026)](images/certs/linkedin-excel-pivottables.jpg){fig-alt="LinkedIn Learning Excel PivotTables certificate for Ruben Garcia"}
+:::

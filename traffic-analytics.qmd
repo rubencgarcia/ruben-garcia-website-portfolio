@@ -1,0 +1,26 @@
+---
+title: "Website Traffic Analytics"
+description: "How traffic to this portfolio website is measured in Google Analytics 4."
+---
+
+
+
+## Measurement Plan
+
+| Question | GA4 report | Metric |
+|---|---|---|
+| Where do visitors come from? | Traffic acquisition | Sessions by channel |
+| Which pages draw attention? | Pages and screens | Views by page |
+| Do visitors engage? | Engagement overview | Engagement rate, average engagement time |
+| Do visitors reach my resume? | Events | Views of the Resume page |
+
+## Results (will be completed Spring 2027)
+
+- **Users:** [add]
+- **Top channel:** [add]
+- **Most viewed page:** [add]
+- **Engagement rate:** [add]
+
+## What I Will Do With It
+
+Feature the pages visitors view most near the top of the site and share the site where my target audience spends time.

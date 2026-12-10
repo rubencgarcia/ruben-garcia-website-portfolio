@@ -1,0 +1,36 @@
+---
+title: "Digital Marketing"
+description: "Email marketing plan, video content, and campaign projects by Ruben Garcia."
+---
+
+I create marketing that people want to be part of. This page shows email, video, and campaign work.
+
+## Email Marketing Plan: Golf Performance Lab
+
+*Class project for a small business, not put into practice.* I wrote the email section of a group marketing plan: a yearly calendar, a monthly newsletter, promotional emails, and triggered emails.
+
+| Campaign | Email type | Offer or content |
+|---|---|---|
+| New Year promotion | Promo | 25% off the first 3 months of membership, a free swing analysis, and a free 30-minute training session |
+| Tournament (Dec 12, 2026) | Event | 4-man scramble at Coyote Hills GC, \$300 per player |
+| Start of Summer | Promo | Summer camp for student learners, \$100 off the full summer of classes |
+| Valentine's Day | Promo | 25% off rentals |
+| Labor Day and Veterans Day | Promo | \$50 off rentals |
+| Black Friday | Promo | \$100 off 5 lessons |
+| Monthly newsletter | Newsletter | Events, a featured business article, and a coach or new technology feature |
+| Abandoned cart and "we miss you" | Triggered | Short reminders that bring customers back |
+
+## Video Content
+
+### Winter guard performance
+
+{{< video https://www.youtube.com/watch?v=uHzjPuEKZqc >}}
+
+### Video shot for a professor's channel
+
+{{< video https://www.youtube.com/watch?v=7A1hnt5lbtw >}}
+
+## Campaign Experience
+
+- **Performing arts outreach:** promotion, recruitment, and fundraising for a program serving 100+ students, raising \$50,000+ annually
+- **Retail campaigns:** in-store campaigns, launches, and community outreach in a store generating \$2M+ annually

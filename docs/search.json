@@ -1,0 +1,254 @@
+[
+  {
+    "objectID": "traffic-analytics.html",
+    "href": "traffic-analytics.html",
+    "title": "Website Traffic Analytics",
+    "section": "",
+    "text": "Question\nGA4 report\nMetric\n\n\n\n\nWhere do visitors come from?\nTraffic acquisition\nSessions by channel\n\n\nWhich pages draw attention?\nPages and screens\nViews by page\n\n\nDo visitors engage?\nEngagement overview\nEngagement rate, average engagement time\n\n\nDo visitors reach my resume?\nEvents\nViews of the Resume page"
+  },
+  {
+    "objectID": "traffic-analytics.html#measurement-plan",
+    "href": "traffic-analytics.html#measurement-plan",
+    "title": "Website Traffic Analytics",
+    "section": "",
+    "text": "Question\nGA4 report\nMetric\n\n\n\n\nWhere do visitors come from?\nTraffic acquisition\nSessions by channel\n\n\nWhich pages draw attention?\nPages and screens\nViews by page\n\n\nDo visitors engage?\nEngagement overview\nEngagement rate, average engagement time\n\n\nDo visitors reach my resume?\nEvents\nViews of the Resume page"
+  },
+  {
+    "objectID": "traffic-analytics.html#results-will-be-completed-spring-2027",
+    "href": "traffic-analytics.html#results-will-be-completed-spring-2027",
+    "title": "Website Traffic Analytics",
+    "section": "Results (will be completed Spring 2027)",
+    "text": "Results (will be completed Spring 2027)\n\nUsers: [add]\nTop channel: [add]\nMost viewed page: [add]\nEngagement rate: [add]"
+  },
+  {
+    "objectID": "traffic-analytics.html#what-i-will-do-with-it",
+    "href": "traffic-analytics.html#what-i-will-do-with-it",
+    "title": "Website Traffic Analytics",
+    "section": "What I Will Do With It",
+    "text": "What I Will Do With It\nFeature the pages visitors view most near the top of the site and share the site where my target audience spends time."
+  },
+  {
+    "objectID": "marketing-analytics.html",
+    "href": "marketing-analytics.html",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "Our team of four is helping the Collins College of Hospitality Management at Cal Poly Pomona reverse an enrollment drop from about 1,178 students in fall 2016 to about 450 in fall 2026. The Dean’s goal is about 600 students.\n\n\n\n\n\n\n\n\nAnalytics objective\nFocus\nTeam member\n\n\n\n\nAO1\nDigital channels and content themes that generate prospective-student inquiry\nJake Evans\n\n\nAO2\nWhere prospective students are lost between application and enrollment\nAldo Naranjo\n\n\nAO3\nRetention differences between first-time freshmen and transfer students\nNik Sahami\n\n\nAO4\nHow community-building Instagram content relates to engagement, participation, and intention to stay\nRuben Garcia\n\n\n\n\n\n\n\n\n\n\n\nNoteStatus\n\n\n\nSurvey and interview approval (IRB) is pending, so there are no findings yet. This page shows the design and method.\n\n\nHypotheses\n\nH4a: Viewing and engaging with Collins Reels and Stories, including perceived modeling features, is associated with event attendance and club participation.\nH4b: Event attendance and club participation are associated with intention to remain enrolled.\n\nMethod\n\nContent coding: Two coders independently code an initial 20% of posts for peer role models, visible student success, manageable challenges, and club or event promotion. Agreement is checked with Cohen’s kappa before coding the rest.\nPost metrics: Views, saves, and shares per 1,000 accounts reached, compared across coded Reels and Stories, plus follower change.\nStudent survey: Participation and intent-to-stay distributions, with rank associations and group comparisons.\nInterviews: Alumni and CMAA leaders explain what belongs in student stories.\nRetention data: First-year retention by cohort is analyzed separately.\n\nTheory: Bandura’s Social Cognitive Theory guides the content features, and Tinto’s student integration model guides participation, belonging, and intention to stay. The estimates describe associations, not causes.\nSee the slides"
+  },
+  {
+    "objectID": "marketing-analytics.html#capstone-collins-college-enrollment-and-retention",
+    "href": "marketing-analytics.html#capstone-collins-college-enrollment-and-retention",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "Our team of four is helping the Collins College of Hospitality Management at Cal Poly Pomona reverse an enrollment drop from about 1,178 students in fall 2016 to about 450 in fall 2026. The Dean’s goal is about 600 students.\n\n\n\n\n\n\n\n\nAnalytics objective\nFocus\nTeam member\n\n\n\n\nAO1\nDigital channels and content themes that generate prospective-student inquiry\nJake Evans\n\n\nAO2\nWhere prospective students are lost between application and enrollment\nAldo Naranjo\n\n\nAO3\nRetention differences between first-time freshmen and transfer students\nNik Sahami\n\n\nAO4\nHow community-building Instagram content relates to engagement, participation, and intention to stay\nRuben Garcia\n\n\n\n\n\n\n\n\n\n\n\nNoteStatus\n\n\n\nSurvey and interview approval (IRB) is pending, so there are no findings yet. This page shows the design and method.\n\n\nHypotheses\n\nH4a: Viewing and engaging with Collins Reels and Stories, including perceived modeling features, is associated with event attendance and club participation.\nH4b: Event attendance and club participation are associated with intention to remain enrolled.\n\nMethod\n\nContent coding: Two coders independently code an initial 20% of posts for peer role models, visible student success, manageable challenges, and club or event promotion. Agreement is checked with Cohen’s kappa before coding the rest.\nPost metrics: Views, saves, and shares per 1,000 accounts reached, compared across coded Reels and Stories, plus follower change.\nStudent survey: Participation and intent-to-stay distributions, with rank associations and group comparisons.\nInterviews: Alumni and CMAA leaders explain what belongs in student stories.\nRetention data: First-year retention by cohort is analyzed separately.\n\nTheory: Bandura’s Social Cognitive Theory guides the content features, and Tinto’s student integration model guides participation, belonging, and intention to stay. The estimates describe associations, not causes.\nSee the slides"
+  },
+  {
+    "objectID": "marketing-analytics.html#more-analytics-work",
+    "href": "marketing-analytics.html#more-analytics-work",
+    "title": "Marketing Analytics",
+    "section": "More Analytics Work",
+    "text": "More Analytics Work\n\nConfirmatory factor analysis study note (R, lavaan)\nStructural equation modeling study note (R, lavaan)\nGA4 queries in BigQuery: CTEs, UNNEST, joins, and window functions"
+  },
+  {
+    "objectID": "slides/collins-retention.html#the-problem",
+    "href": "slides/collins-retention.html#the-problem",
+    "title": "Collins College Enrollment and Retention",
+    "section": "The Problem",
+    "text": "The Problem\n\nEnrollment fell from about 1,178 students (fall 2016) to about 450 (fall 2026).\n\n\nThe Dean’s goal is about 600 students\nCal Poly Pomona overall stayed near 28,000\nMany current students have little involvement outside the classroom"
+  },
+  {
+    "objectID": "slides/collins-retention.html#project-objectives",
+    "href": "slides/collins-retention.html#project-objectives",
+    "title": "Collins College Enrollment and Retention",
+    "section": "Project Objectives",
+    "text": "Project Objectives\n\nIncrease enrollment toward about 600\nImprove retention through engagement and belonging, especially for first-time freshmen\nRaise prospective-student awareness through content tied to campus and industry events"
+  },
+  {
+    "objectID": "slides/collins-retention.html#our-teams-four-analytics-objectives",
+    "href": "slides/collins-retention.html#our-teams-four-analytics-objectives",
+    "title": "Collins College Enrollment and Retention",
+    "section": "Our Team’s Four Analytics Objectives",
+    "text": "Our Team’s Four Analytics Objectives\n\n\n\n\n\n\n\n\n\nFocus\nLead\n\n\n\n\nAO1\nChannels and content that drive inquiry\nJake Evans\n\n\nAO2\nApplication-to-enrollment loss\nAldo Naranjo\n\n\nAO3\nFreshman vs. transfer retention\nNik Sahami\n\n\nAO4\nInstagram community-building content\nRuben Garcia"
+  },
+  {
+    "objectID": "slides/collins-retention.html#my-focus-ao4",
+    "href": "slides/collins-retention.html#my-focus-ao4",
+    "title": "Collins College Enrollment and Retention",
+    "section": "My Focus: AO4",
+    "text": "My Focus: AO4\nHow does community-building content in Collins Instagram Reels and Stories relate to:\n\nonline engagement\nstudent participation\nintention to stay"
+  },
+  {
+    "objectID": "slides/collins-retention.html#theory",
+    "href": "slides/collins-retention.html#theory",
+    "title": "Collins College Enrollment and Retention",
+    "section": "Theory",
+    "text": "Theory\n\nBandura’s Social Cognitive Theory: seeing peers succeed builds confidence (Bandura, 1986)\nTinto’s student integration model: belonging and participation support staying enrolled (Tinto, 1993)"
+  },
+  {
+    "objectID": "slides/collins-retention.html#hypotheses",
+    "href": "slides/collins-retention.html#hypotheses",
+    "title": "Collins College Enrollment and Retention",
+    "section": "Hypotheses",
+    "text": "Hypotheses\n\nH4a: Engaging with Reels and Stories relates to event attendance and club participation.\n\n\nH4b: Participation relates to intention to remain enrolled."
+  },
+  {
+    "objectID": "slides/collins-retention.html#method",
+    "href": "slides/collins-retention.html#method",
+    "title": "Collins College Enrollment and Retention",
+    "section": "Method",
+    "text": "Method\n\nCode posts for role models, visible success, manageable challenges, and club or event promotion\nCompare views, saves, and shares per 1,000 accounts reached\nStudent survey and interviews with alumni and CMAA leaders\nRetention analyzed separately by cohort"
+  },
+  {
+    "objectID": "slides/collins-retention.html#where-we-are",
+    "href": "slides/collins-retention.html#where-we-are",
+    "title": "Collins College Enrollment and Retention",
+    "section": "Where We Are",
+    "text": "Where We Are\n\nSurvey and interview approval (IRB) is pending\nFindings are expected next semester\nResults describe associations, not causes"
+  },
+  {
+    "objectID": "slides/collins-retention.html#how-i-styled-these-slides",
+    "href": "slides/collins-retention.html#how-i-styled-these-slides",
+    "title": "Collins College Enrollment and Retention",
+    "section": "How I Styled These Slides",
+    "text": "How I Styled These Slides\nTeals and blues for structure, silver for panels, and gold for emphasis.\n.reveal h2 { border-bottom: 4px solid #c9a227; }\n.reveal table th { background: #0b4f6c; color: #fff; }"
+  },
+  {
+    "objectID": "slides/collins-retention.html#references",
+    "href": "slides/collins-retention.html#references",
+    "title": "Collins College Enrollment and Retention",
+    "section": "References",
+    "text": "References\nBandura, A. (1986). Social foundations of thought and action: A social cognitive theory. Prentice-Hall.\nTinto, V. (1993). Leaving college: Rethinking the causes and cures of student attrition (2nd ed.). University of Chicago Press."
+  },
+  {
+    "objectID": "slides/collins-retention.html#thank-you",
+    "href": "slides/collins-retention.html#thank-you",
+    "title": "Collins College Enrollment and Retention",
+    "section": "Thank You",
+    "text": "Thank You\nRuben Garcia | MS Digital Marketing, Cal Poly Pomona"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Marketing professional with 8+ years of experience building campaigns, growing engaged audiences, and creating memorable live experiences.\nDownload my resume (PDF)"
+  },
+  {
+    "objectID": "resume.html#profile",
+    "href": "resume.html#profile",
+    "title": "Resume",
+    "section": "Profile",
+    "text": "Profile\nMarketing professional with 8+ years of experience across retail, performing arts, and production environments. I apply consumer behavior research and positive psychology principles, including belonging, motivation, social proof, and positive reinforcement, to turn creative ideas into measurable results. I am skilled in social media content strategy, event marketing, cross-functional coordination, deadline-driven delivery, and KPI reporting. I am a Master’s candidate in Digital Marketing at Cal Poly Pomona."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Resume",
+    "section": "Education",
+    "text": "Education\n\n\n\n\n\n\n\n\nDegree\nSchool\nYear\n\n\n\n\nM.S., Digital Marketing\nCalifornia State Polytechnic University, Pomona\nExpected Fall 2027\n\n\nB.A., Anthropology; Minor, Psychology\nUniversity of California, Merced\n2015"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Resume",
+    "section": "Experience",
+    "text": "Experience\n\nQuality Control / Shipping Lead, Creative Costuming Designs (2026–Present)\n\nProtect brand reputation and customer satisfaction as the final approval checkpoint, inspecting every costume against company standards.\nPhotograph completed costumes for designer approval so finished products are presented accurately and consistently.\nShape the customer unboxing experience through packaging, finishing details, and shipment presentation, and communicate delays clearly.\nLead and motivate a production team with clear priorities and positive reinforcement to meet quality and shipping deadlines in peak band season, tracking quality, shipment, and order data in Excel and Word.\n\n\n\nOperational and Sales Growth Manager, Lush Cosmetics (2018–July 2026)\n\nLed customer engagement and brand experience campaigns in a high-volume retail environment generating over $2M annually.\nPlanned and executed in-store marketing campaigns, product launches, and community outreach that raised brand visibility and drove foot traffic.\nApplied positive psychology techniques, such as personalized recognition, storytelling, and positive reinforcement, to increase customer retention, product awareness, and sales.\nAnalyzed sales trends, KPIs, and customer behavior data in Excel and Google Workspace to identify growth opportunities and report campaign performance.\nCoached and trained a team of 10+ employees on brand voice, storytelling, and experiential selling.\n\n\n\nDirector of Education and Outreach, Diamond Bar High School Performing Arts Program (2021–Present)\n\nLead outreach, recruitment, and community engagement campaigns for a competitive performing arts program serving 100+ students.\nManage social media promotion, event marketing, and fundraising campaigns that generate over $50,000 annually.\nDevelop communication strategies and branded messaging, tracking engagement metrics to grow participation and program visibility.\nCoordinate branded performances, showcases, and public events with staff, parents, students, and community partners.\nBuild training content and educational materials that use positive reinforcement and motivation-based design."
+  },
+  {
+    "objectID": "resume.html#electronic-dance-music-knowledge-and-festival-experience",
+    "href": "resume.html#electronic-dance-music-knowledge-and-festival-experience",
+    "title": "Resume",
+    "section": "Electronic Dance Music Knowledge and Festival Experience",
+    "text": "Electronic Dance Music Knowledge and Festival Experience\nI have followed electronic dance music since 2007, across Eurodance, electro house, dubstep, tech house, and hard techno. That gives me firsthand insight into how artists, sounds, and fan culture evolve and what resonates with festival audiences.\n\nFestivals attended: Lightning in a Bottle (4 years), Nocturnal Wonderland (2 years), Dreamstate, and Same Same But Different.\nMusic production: I create original psychedelic trance edits in GarageBand."
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Resume",
+    "section": "Skills",
+    "text": "Skills\nMarketing and Strategy\nIntegrated Campaign Planning Social Media Content Strategy Event Marketing SEO Optimization Consumer Behavior Analysis Positive Psychology Applications Brand Voice and Copywriting Community Outreach KPI and Performance Reporting\nPlatforms and Analytics\nGoogle Analytics BigQuery Qualtrics Meta Business Instagram TikTok Microsoft Excel Google Workspace\nCreative and Technical\nCanva Adobe Photoshop GarageBand RStudio Positron"
+  },
+  {
+    "objectID": "presentation.html",
+    "href": "presentation.html",
+    "title": "Collins College Enrollment and Retention: Slides",
+    "section": "",
+    "text": "Open the slides in a full window"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ruben Garcia",
+    "section": "",
+    "text": "Be the life of the party through social media."
+  },
+  {
+    "objectID": "index.html#career-objective",
+    "href": "index.html#career-objective",
+    "title": "Ruben Garcia",
+    "section": "Career Objective",
+    "text": "Career Objective\nI take my drive for marketing and meet it with my passion for dance, music, and video games. I am an MS Digital Marketing candidate at Cal Poly Pomona (expected Fall 2027) with 8+ years of experience building campaigns, leading teams, and creating live experiences. I work with prospective clients, hiring managers, and marketing businesses who want audiences that show up and stay."
+  },
+  {
+    "objectID": "index.html#highlighted-achievements",
+    "href": "index.html#highlighted-achievements",
+    "title": "Ruben Garcia",
+    "section": "Highlighted Achievements",
+    "text": "Highlighted Achievements\n\nWGI World Championships finalist in 2019 and 2026 as a color guard instructor\nLed a team of 94+ students and promoted the program through social media and events\n$50,000+ raised annually through outreach and fundraising campaigns\nFour certifications: HubSpot, Google Analytics, and Excel PivotTables\nCollins College capstone: analytics on Instagram content and student retention"
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Ruben Garcia",
+    "section": "Skills",
+    "text": "Skills\nSocial Media Content Strategy Email Marketing Digital Advertising Event Marketing Google Analytics BigQuery and SQL R and Quarto Qualtrics Team Leadership"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Ruben Garcia",
+    "section": "Education",
+    "text": "Education\n\n\n\n\n\n\n\n\nDegree\nSchool\nYear\n\n\n\n\nM.S., Digital Marketing\nCal Poly Pomona\nExpected Fall 2027\n\n\nB.A., Anthropology (minor in Psychology)\nUniversity of California, Merced\n2015"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Ruben Garcia",
+    "section": "Contact",
+    "text": "Contact"
+  },
+  {
+    "objectID": "certifications.html",
+    "href": "certifications.html",
+    "title": "Certifications",
+    "section": "",
+    "text": "HubSpot Digital Advertising Certified (valid Dec 2, 2026 to Dec 31, 2028)\n\n\n\n\n\n\n\nHubSpot Email Marketing Certified (valid Dec 6, 2026 to Jan 4, 2029)\n\n\n\n\n\n\n\n\n\nGoogle Analytics Certification (issued Sep 14, 2026)\n\n\n\n\n\n\n\nLinkedIn Learning: Excel PivotTables (completed Oct 15, 2026)"
+  },
+  {
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Digital Marketing",
+    "section": "",
+    "text": "I create marketing that people want to be part of. This page shows email, video, and campaign work."
+  },
+  {
+    "objectID": "digital-marketing.html#email-marketing-plan-golf-performance-lab",
+    "href": "digital-marketing.html#email-marketing-plan-golf-performance-lab",
+    "title": "Digital Marketing",
+    "section": "Email Marketing Plan: Golf Performance Lab",
+    "text": "Email Marketing Plan: Golf Performance Lab\nClass project for a small business, not put into practice. I wrote the email section of a group marketing plan: a yearly calendar, a monthly newsletter, promotional emails, and triggered emails.\n\n\n\n\n\n\n\n\nCampaign\nEmail type\nOffer or content\n\n\n\n\nNew Year promotion\nPromo\n25% off the first 3 months of membership, a free swing analysis, and a free 30-minute training session\n\n\nTournament (Dec 12, 2026)\nEvent\n4-man scramble at Coyote Hills GC, $300 per player\n\n\nStart of Summer\nPromo\nSummer camp for student learners, $100 off the full summer of classes\n\n\nValentine’s Day\nPromo\n25% off rentals\n\n\nLabor Day and Veterans Day\nPromo\n$50 off rentals\n\n\nBlack Friday\nPromo\n$100 off 5 lessons\n\n\nMonthly newsletter\nNewsletter\nEvents, a featured business article, and a coach or new technology feature\n\n\nAbandoned cart and “we miss you”\nTriggered\nShort reminders that bring customers back"
+  },
+  {
+    "objectID": "digital-marketing.html#video-content",
+    "href": "digital-marketing.html#video-content",
+    "title": "Digital Marketing",
+    "section": "Video Content",
+    "text": "Video Content\n\nWinter guard performance\n\n\n\nVideo shot for a professor’s channel"
+  },
+  {
+    "objectID": "digital-marketing.html#campaign-experience",
+    "href": "digital-marketing.html#campaign-experience",
+    "title": "Digital Marketing",
+    "section": "Campaign Experience",
+    "text": "Campaign Experience\n\nPerforming arts outreach: promotion, recruitment, and fundraising for a program serving 100+ students, raising $50,000+ annually\nRetail campaigns: in-store campaigns, launches, and community outreach in a store generating $2M+ annually"
+  }
+]

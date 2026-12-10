@@ -1,0 +1,18 @@
+/*-- scss:defaults --*/
+$primary: #0f766e;
+$body-bg: #fbfaf7;
+$font-family-sans-serif: "Helvetica Neue", Arial, sans-serif;
+$headings-font-weight: 700;
+
+/*-- scss:rules --*/
+.hero {
+  background: linear-gradient(135deg, #0b4f6c, #0f766e);
+  color: white;
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+.profile-photo { border-radius: 16px; box-shadow: 0 6px 18px rgba(0,0,0,0.25); max-width: 100%; }
+.skill-badge { display: inline-block; background: $primary; color: white; padding: 0.25rem 0.75rem; margin: 0.2rem; border-radius: 999px; font-size: 0.9rem; }
+h2 { border-bottom: 3px solid #c9a227; padding-bottom: 0.2rem; }

@@ -1,0 +1,45 @@
+---
+title: "Marketing Analytics"
+description: "Ruben Garcia's analytics work: the Collins College enrollment and retention capstone, plus SQL and statistics projects."
+---
+
+## Capstone: Collins College Enrollment and Retention
+
+Our team of four is helping the Collins College of Hospitality Management at Cal Poly Pomona reverse an enrollment drop from about 1,178 students in fall 2016 to about 450 in fall 2026. The Dean's goal is about 600 students.
+
+| Analytics objective | Focus | Team member |
+|---|---|---|
+| AO1 | Digital channels and content themes that generate prospective-student inquiry | Jake Evans |
+| AO2 | Where prospective students are lost between application and enrollment | Aldo Naranjo |
+| AO3 | Retention differences between first-time freshmen and transfer students | Nik Sahami |
+| **AO4** | **How community-building Instagram content relates to engagement, participation, and intention to stay** | **Ruben Garcia** |
+
+### My Contribution: AO4
+
+::: {.callout-note}
+## Status
+Survey and interview approval (IRB) is pending, so there are no findings yet. This page shows the design and method.
+:::
+
+**Hypotheses**
+
+- **H4a:** Viewing and engaging with Collins Reels and Stories, including perceived modeling features, is associated with event attendance and club participation.
+- **H4b:** Event attendance and club participation are associated with intention to remain enrolled.
+
+**Method**
+
+- **Content coding:** Two coders independently code an initial 20% of posts for peer role models, visible student success, manageable challenges, and club or event promotion. Agreement is checked with Cohen's kappa before coding the rest.
+- **Post metrics:** Views, saves, and shares per 1,000 accounts reached, compared across coded Reels and Stories, plus follower change.
+- **Student survey:** Participation and intent-to-stay distributions, with rank associations and group comparisons.
+- **Interviews:** Alumni and CMAA leaders explain what belongs in student stories.
+- **Retention data:** First-year retention by cohort is analyzed separately.
+
+**Theory:** Bandura's Social Cognitive Theory guides the content features, and Tinto's student integration model guides participation, belonging, and intention to stay. The estimates describe associations, not causes.
+
+[See the slides](presentation.qmd){.btn .btn-primary}
+
+## More Analytics Work
+
+- [Confirmatory factor analysis study note (R, lavaan)](https://github.com/rubencgarcia/M11-Study-Note-CFA-Model-building)
+- [Structural equation modeling study note (R, lavaan)](https://github.com/rubencgarcia/M13-SEM-Notebook)
+- GA4 queries in BigQuery: CTEs, UNNEST, joins, and window functions

@@ -1,0 +1,91 @@
+---
+title: "Collins College Enrollment and Retention"
+subtitle: "Instagram Content and Student Intention to Stay"
+author: "Ruben Garcia"
+format:
+  revealjs:
+    theme: [simple, slides.scss]
+    slide-number: true
+    transition: fade
+    embed-resources: true
+---
+
+## The Problem
+
+::: {.silver-box}
+Enrollment fell from about **1,178** students (fall 2016) to about **450** (fall 2026).
+:::
+
+- The Dean's goal is about **600** students
+- Cal Poly Pomona overall stayed near 28,000
+- Many current students have little involvement outside the classroom
+
+## Project Objectives
+
+1. Increase enrollment toward about 600
+2. Improve retention through engagement and belonging, especially for first-time freshmen
+3. Raise prospective-student awareness through content tied to campus and industry events
+
+## Our Team's Four Analytics Objectives
+
+| | Focus | Lead |
+|---|---|---|
+| AO1 | Channels and content that drive inquiry | Jake Evans |
+| AO2 | Application-to-enrollment loss | Aldo Naranjo |
+| AO3 | Freshman vs. transfer retention | Nik Sahami |
+| **AO4** | **Instagram community-building content** | **Ruben Garcia** |
+
+## My Focus: AO4
+
+How does community-building content in Collins Instagram **Reels and Stories** relate to:
+
+- online engagement
+- student participation
+- intention to stay
+
+## Theory
+
+- **Bandura's Social Cognitive Theory:** seeing peers succeed builds confidence (Bandura, 1986)
+- **Tinto's student integration model:** belonging and participation support staying enrolled (Tinto, 1993)
+
+## Hypotheses
+
+::: {.silver-box}
+**H4a:** Engaging with Reels and Stories relates to event attendance and club participation.
+:::
+
+::: {.silver-box}
+**H4b:** Participation relates to intention to remain enrolled.
+:::
+
+## Method
+
+- Code posts for **role models, visible success, manageable challenges, and club or event promotion**
+- Compare views, saves, and shares per 1,000 accounts reached
+- Student **survey** and **interviews** with alumni and CMAA leaders
+- Retention analyzed separately by cohort
+
+## Where We Are
+
+- Survey and interview approval (IRB) is **pending**
+- Findings are expected next semester
+- Results describe **associations**, not causes
+
+## How I Styled These Slides
+
+Teals and blues for structure, silver for panels, and **<span class="gold">gold</span>** for emphasis.
+
+```scss
+.reveal h2 { border-bottom: 4px solid #c9a227; }
+.reveal table th { background: #0b4f6c; color: #fff; }
+```
+
+## References {.smaller}
+
+Bandura, A. (1986). *Social foundations of thought and action: A social cognitive theory*. Prentice-Hall.
+
+Tinto, V. (1993). *Leaving college: Rethinking the causes and cures of student attrition* (2nd ed.). University of Chicago Press.
+
+## Thank You
+
+Ruben Garcia | MS Digital Marketing, Cal Poly Pomona

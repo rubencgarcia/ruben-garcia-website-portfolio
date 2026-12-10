@@ -1,0 +1,38 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - files/*.pdf
+
+website:
+  title: "Ruben Garcia"
+  description: "Ruben Garcia is a digital marketing graduate student blending marketing analytics and social media content for entertainment, events, and non-profit brands."
+  site-url: https://rubencgarcia.github.io/ruben-garcia-website-portfolio/
+  favicon: images/ruben.jpeg
+  open-graph: true
+  twitter-card: true
+  # google-analytics: "G-XXXXXXXXXX"   # add your own GA4 Measurement ID here
+  navbar:
+    background: primary
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Digital Marketing"
+        href: digital-marketing.qmd
+      - text: "Marketing Analytics"
+        href: marketing-analytics.qmd
+      - text: "Collins College Slides"
+        href: presentation.qmd
+      - text: "Website Traffic Analytics"
+        href: traffic-analytics.qmd
+      - text: "Certifications"
+        href: certifications.qmd
+      - text: "Resume"
+        href: resume.qmd
+  page-footer: "© 2026 Ruben Garcia | MS Digital Marketing, Cal Poly Pomona"
+
+lang: en
+format:
+  html:
+    theme: [cosmo, custom.scss]
+    toc: true

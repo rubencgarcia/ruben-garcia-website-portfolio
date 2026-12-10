@@ -1,0 +1,44 @@
+---
+title: "Ruben Garcia"
+subtitle: "Digital Marketing Graduate Student | Social Media | Analytics"
+description: "Home page of Ruben Garcia, an MS Digital Marketing student at Cal Poly Pomona combining marketing analytics with social media content."
+---
+
+::: hero
+Be the life of the party through social media.
+:::
+
+::: {.columns}
+::: {.column width="35%"}
+![Ruben Garcia](images/ruben.jpeg){.profile-photo fig-alt="Ruben Garcia in a gray suit on the Cal Poly Pomona campus"}
+:::
+
+::: {.column width="65%"}
+## Career Objective
+
+I take my drive for marketing and meet it with my passion for dance, music, and video games. I am an MS Digital Marketing candidate at Cal Poly Pomona (expected Fall 2027) with 8+ years of experience building campaigns, leading teams, and creating live experiences. I work with prospective clients, hiring managers, and marketing businesses who want audiences that show up and stay.
+:::
+:::
+
+## Highlighted Achievements
+
+- **WGI World Championships finalist** in 2019 and 2026 as a color guard instructor
+- **Led a team of 94+ students** and promoted the program through social media and events
+- **\$50,000+ raised annually** through outreach and fundraising campaigns
+- **Four certifications:** [HubSpot, Google Analytics, and Excel PivotTables](certifications.qmd)
+- **Collins College capstone:** [analytics on Instagram content and student retention](marketing-analytics.qmd)
+
+## Skills
+
+[Social Media Content Strategy]{.skill-badge} [Email Marketing]{.skill-badge} [Digital Advertising]{.skill-badge} [Event Marketing]{.skill-badge} [Google Analytics]{.skill-badge} [BigQuery and SQL]{.skill-badge} [R and Quarto]{.skill-badge} [Qualtrics]{.skill-badge} [Team Leadership]{.skill-badge}
+
+## Education
+
+| Degree | School | Year |
+|---|---|---|
+| M.S., Digital Marketing | Cal Poly Pomona | Expected Fall 2027 |
+| B.A., Anthropology (minor in Psychology) | University of California, Merced | 2015 |
+
+## Contact
+
+<!-- Add your LinkedIn or professional email here -->

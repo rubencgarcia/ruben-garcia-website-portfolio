@@ -1,0 +1,66 @@
+---
+title: "Resume"
+---
+
+::: hero
+Marketing professional with 8+ years of experience building campaigns, growing engaged audiences, and creating memorable live experiences.
+:::
+
+[Download my resume (PDF)](files/Ruben-Garcia-Resume.pdf){.btn .btn-primary target="_blank"}
+
+## Profile
+
+Marketing professional with 8+ years of experience across retail, performing arts, and production environments. I apply consumer behavior research and positive psychology principles, including belonging, motivation, social proof, and positive reinforcement, to turn creative ideas into measurable results. I am skilled in social media content strategy, event marketing, cross-functional coordination, deadline-driven delivery, and KPI reporting. I am a Master's candidate in Digital Marketing at Cal Poly Pomona.
+
+## Education
+
+| Degree | School | Year |
+|---|---|---|
+| M.S., Digital Marketing | California State Polytechnic University, Pomona | Expected Fall 2027 |
+| B.A., Anthropology; Minor, Psychology | University of California, Merced | 2015 |
+
+## Experience
+
+### Quality Control / Shipping Lead, Creative Costuming Designs (2026–Present)
+
+- Protect brand reputation and customer satisfaction as the final approval checkpoint, inspecting every costume against company standards.
+- Photograph completed costumes for designer approval so finished products are presented accurately and consistently.
+- Shape the customer unboxing experience through packaging, finishing details, and shipment presentation, and communicate delays clearly.
+- Lead and motivate a production team with clear priorities and positive reinforcement to meet quality and shipping deadlines in peak band season, tracking quality, shipment, and order data in Excel and Word.
+
+### Operational and Sales Growth Manager, Lush Cosmetics (2018–July 2026)
+
+- Led customer engagement and brand experience campaigns in a high-volume retail environment generating over \$2M annually.
+- Planned and executed in-store marketing campaigns, product launches, and community outreach that raised brand visibility and drove foot traffic.
+- Applied positive psychology techniques, such as personalized recognition, storytelling, and positive reinforcement, to increase customer retention, product awareness, and sales.
+- Analyzed sales trends, KPIs, and customer behavior data in Excel and Google Workspace to identify growth opportunities and report campaign performance.
+- Coached and trained a team of 10+ employees on brand voice, storytelling, and experiential selling.
+
+### Director of Education and Outreach, Diamond Bar High School Performing Arts Program (2021–Present)
+
+- Lead outreach, recruitment, and community engagement campaigns for a competitive performing arts program serving 100+ students.
+- Manage social media promotion, event marketing, and fundraising campaigns that generate over \$50,000 annually.
+- Develop communication strategies and branded messaging, tracking engagement metrics to grow participation and program visibility.
+- Coordinate branded performances, showcases, and public events with staff, parents, students, and community partners.
+- Build training content and educational materials that use positive reinforcement and motivation-based design.
+
+## Electronic Dance Music Knowledge and Festival Experience
+
+I have followed electronic dance music since 2007, across Eurodance, electro house, dubstep, tech house, and hard techno. That gives me firsthand insight into how artists, sounds, and fan culture evolve and what resonates with festival audiences.
+
+- **Festivals attended:** Lightning in a Bottle (4 years), Nocturnal Wonderland (2 years), Dreamstate, and Same Same But Different.
+- **Music production:** I create original psychedelic trance edits in GarageBand.
+
+## Skills
+
+**Marketing and Strategy**
+
+[Integrated Campaign Planning]{.skill-badge} [Social Media Content Strategy]{.skill-badge} [Event Marketing]{.skill-badge} [SEO Optimization]{.skill-badge} [Consumer Behavior Analysis]{.skill-badge} [Positive Psychology Applications]{.skill-badge} [Brand Voice and Copywriting]{.skill-badge} [Community Outreach]{.skill-badge} [KPI and Performance Reporting]{.skill-badge}
+
+**Platforms and Analytics**
+
+[Google Analytics]{.skill-badge} [BigQuery]{.skill-badge} [Qualtrics]{.skill-badge} [Meta Business]{.skill-badge} [Instagram]{.skill-badge} [TikTok]{.skill-badge} [Microsoft Excel]{.skill-badge} [Google Workspace]{.skill-badge}
+
+**Creative and Technical**
+
+[Canva]{.skill-badge} [Adobe Photoshop]{.skill-badge} [GarageBand]{.skill-badge} [RStudio]{.skill-badge} [Positron]{.skill-badge}
